@@ -1,0 +1,3 @@
+# 运行期无第三方依赖：只用标准库 + 本机 ffmpeg/ffprobe。
+# numpy 只是静音检测的可选加速项，缺少时自动退回纯 Python 实现，故不在此强制安装；
+# 需要向量化加速时执行 python -m pip install "numpy>=1.26"。

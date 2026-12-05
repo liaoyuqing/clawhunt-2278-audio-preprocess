@@ -1,0 +1,139 @@
+{
+  "sample_rate": 44100,
+  "channels": 2,
+  "total_s": 3600.0,
+  "segments": [
+    {
+      "kind": "tone",
+      "duration_s": 300.0,
+      "tone_hz": 320.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 0.3,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 212.7,
+      "tone_hz": 440.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 385.0,
+      "tone_hz": 523.25
+    },
+    {
+      "kind": "silence",
+      "duration_s": 0.3,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 126.7,
+      "tone_hz": 660.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 471.0,
+      "tone_hz": 320.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 0.3,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 41.7,
+      "tone_hz": 440.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 512.0,
+      "tone_hz": 523.25
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 42.0,
+      "tone_hz": 660.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 0.3,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 469.7,
+      "tone_hz": 320.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 428.0,
+      "tone_hz": 440.0
+    },
+    {
+      "kind": "silence",
+      "duration_s": 0.3,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 84.7,
+      "tone_hz": 523.25
+    },
+    {
+      "kind": "silence",
+      "duration_s": 2.0,
+      "tone_hz": 0.0
+    },
+    {
+      "kind": "tone",
+      "duration_s": 513.0,
+      "tone_hz": 660.0
+    }
+  ],
+  "cut_starts_s": [
+    513.0,
+    1027.0,
+    1542.0,
+    2056.0,
+    2570.0,
+    3085.0
+  ],
+  "long_pause_s": 2.0,
+  "short_pause_s": 0.3,
+  "short_pause_at_s": [
+    300.0,
+    900.0,
+    1500.0,
+    2100.0,
+    3000.0
+  ]
+}

@@ -1,0 +1,21 @@
+AC3 证据：模拟 ffmpeg 失败的清理与错误码
+
+场景: ffmpeg 非零退出
+  status=failed  error_code=DECODE_ERROR  retryable=false
+  workdir_cleaned=true  workdir_exists=false  leftover_task_dirs=[]
+  expected: error_code=DECODE_ERROR  retryable=false  cleanup=true  leftover=[]
+  RESULT: PASS
+
+场景: ffmpeg 执行超时（0.4 秒上限）
+  status=failed  error_code=FFMPEG_TIMEOUT  retryable=true
+  workdir_cleaned=true  workdir_exists=false  leftover_task_dirs=[]
+  expected: error_code=FFMPEG_TIMEOUT  retryable=true  cleanup=true  leftover=[]
+  RESULT: PASS
+
+场景: 源文件不存在
+  status=failed  error_code=STORAGE_ERROR  retryable=true
+  workdir_cleaned=true  workdir_exists=false  leftover_task_dirs=[]
+  expected: error_code=STORAGE_ERROR  retryable=true  cleanup=true  leftover=[]
+  RESULT: PASS
+
+SUMMARY: PASS

@@ -1,0 +1,90 @@
+{
+  "audio_file_id": "sample-60min",
+  "chunk_count": 7,
+  "total_ms": 3600000,
+  "loudness": {
+    "input_lufs": -37.17,
+    "output_lufs": -15.89,
+    "mode": "linear",
+    "target_lufs": -16.0
+  },
+  "silence_count": 6,
+  "chunks": [
+    {
+      "chunk_no": 0,
+      "start_ms": 0,
+      "end_ms": 514000,
+      "duration_s": 514.0,
+      "probed_duration_s": 514.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_000.wav"
+    },
+    {
+      "chunk_no": 1,
+      "start_ms": 514000,
+      "end_ms": 1028000,
+      "duration_s": 514.0,
+      "probed_duration_s": 514.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_001.wav"
+    },
+    {
+      "chunk_no": 2,
+      "start_ms": 1028000,
+      "end_ms": 1543000,
+      "duration_s": 515.0,
+      "probed_duration_s": 515.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_002.wav"
+    },
+    {
+      "chunk_no": 3,
+      "start_ms": 1543000,
+      "end_ms": 2057000,
+      "duration_s": 514.0,
+      "probed_duration_s": 514.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_003.wav"
+    },
+    {
+      "chunk_no": 4,
+      "start_ms": 2057000,
+      "end_ms": 2571000,
+      "duration_s": 514.0,
+      "probed_duration_s": 514.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_004.wav"
+    },
+    {
+      "chunk_no": 5,
+      "start_ms": 2571000,
+      "end_ms": 3086000,
+      "duration_s": 515.0,
+      "probed_duration_s": 515.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_005.wav"
+    },
+    {
+      "chunk_no": 6,
+      "start_ms": 3086000,
+      "end_ms": 3600000,
+      "duration_s": 514.0,
+      "probed_duration_s": 514.0,
+      "is_hard_cut": false,
+      "storage_key": "ip/audio/sample-60min/chunks/chunk_006.wav"
+    }
+  ],
+  "checks": [
+    "[PASS] task_status :: status=succeeded chunks=7 total_ms=3600000",
+    "[PASS] AC1.chunk_count :: 实测 7，期望 6-7",
+    "[PASS] AC1.adjacency :: 6 处衔接 gap 全部为 0",
+    "[PASS] AC1.cover_full :: first_start=0 last_end=3600000 duration=3600000",
+    "[PASS] AC1.chunk_no :: chunk_no 从 0 连续递增",
+    "[PASS] AC1.hard_cut_overlap :: 硬切块均有 2 秒重叠或本样例无需硬切",
+    "[PASS] AC2.max_duration :: 最长块=515000ms",
+    "[PASS] AC2.format_16k_mono_16bit :: 全部 chunk 均为 pcm_s16le 16000Hz 单声道",
+    "[PASS] AC1.manifest_fields :: 缺字段=[] manifest_chunks=7",
+    "[PASS] cleanup.after_success :: 隔离目录已清空"
+  ],
+  "passed": true
+}

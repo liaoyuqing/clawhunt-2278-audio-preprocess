@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ip-audio-preprocess"
+version = "1.0.0"
+description = "ip.preprocess_audio: transcode, EBU R128 loudness normalization and silence-based chunking"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+fast = ["numpy>=1.26"]
+dev = ["pytest>=8.0", "numpy>=1.26"]
+
+[project.scripts]
+ip-preprocess-audio = "ip_audio.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

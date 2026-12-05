@@ -1,0 +1,28 @@
+sample: var\samples\sample_60min.mp3
+audio_file_id: sample-60min
+chunks: 7
+total_ms: 3600000
+loudness: {"input_lufs": -37.17, "output_lufs": -15.89, "mode": "linear", "target_lufs": -16.0}
+silence_intervals: 6
+chunk_table:
+  no | start_ms | end_ms | duration_ms | probed_s | is_hard_cut | storage_key
+  0 | 0 | 514000 | 514000 | 514.000 | false | ip/audio/sample-60min/chunks/chunk_000.wav
+  1 | 514000 | 1028000 | 514000 | 514.000 | false | ip/audio/sample-60min/chunks/chunk_001.wav
+  2 | 1028000 | 1543000 | 515000 | 515.000 | false | ip/audio/sample-60min/chunks/chunk_002.wav
+  3 | 1543000 | 2057000 | 514000 | 514.000 | false | ip/audio/sample-60min/chunks/chunk_003.wav
+  4 | 2057000 | 2571000 | 514000 | 514.000 | false | ip/audio/sample-60min/chunks/chunk_004.wav
+  5 | 2571000 | 3086000 | 515000 | 515.000 | false | ip/audio/sample-60min/chunks/chunk_005.wav
+  6 | 3086000 | 3600000 | 514000 | 514.000 | false | ip/audio/sample-60min/chunks/chunk_006.wav
+
+[PASS] task_status :: status=succeeded chunks=7 total_ms=3600000
+[PASS] AC1.chunk_count :: 实测 7，期望 6-7
+[PASS] AC1.adjacency :: 6 处衔接 gap 全部为 0
+[PASS] AC1.cover_full :: first_start=0 last_end=3600000 duration=3600000
+[PASS] AC1.chunk_no :: chunk_no 从 0 连续递增
+[PASS] AC1.hard_cut_overlap :: 硬切块均有 2 秒重叠或本样例无需硬切
+[PASS] AC2.max_duration :: 最长块=515000ms
+[PASS] AC2.format_16k_mono_16bit :: 全部 chunk 均为 pcm_s16le 16000Hz 单声道
+[PASS] AC1.manifest_fields :: 缺字段=[] manifest_chunks=7
+[PASS] cleanup.after_success :: 隔离目录已清空
+
+RESULT: PASS

@@ -1,0 +1,9 @@
+ffprobe 实测（每个 chunk 一行，字段取自 ffprobe JSON）
+file | codec | sample_fmt | sample_rate | channels | duration_s | size_bytes
+ip/audio/sample-60min/chunks/chunk_000.wav | pcm_s16le | s16 | 16000 | 1 | 514.000 | 16448078
+ip/audio/sample-60min/chunks/chunk_001.wav | pcm_s16le | s16 | 16000 | 1 | 514.000 | 16448078
+ip/audio/sample-60min/chunks/chunk_002.wav | pcm_s16le | s16 | 16000 | 1 | 515.000 | 16480078
+ip/audio/sample-60min/chunks/chunk_003.wav | pcm_s16le | s16 | 16000 | 1 | 514.000 | 16448078
+ip/audio/sample-60min/chunks/chunk_004.wav | pcm_s16le | s16 | 16000 | 1 | 514.000 | 16448078
+ip/audio/sample-60min/chunks/chunk_005.wav | pcm_s16le | s16 | 16000 | 1 | 515.000 | 16480078
+ip/audio/sample-60min/chunks/chunk_006.wav | pcm_s16le | s16 | 16000 | 1 | 514.000 | 16448078
