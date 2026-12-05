@@ -12,8 +12,7 @@
 | --- | --- |
 | 仓库 | https://github.com/liaoyuqing/clawhunt-2278-audio-preprocess （公开，匿名可读） |
 | 分支 | main |
-| 实现提交 | `d0721c4886c1`：实现、测试、依赖声明与 docs/checks 全部证据都在这个提交里 |
-| 文档增补 | 本节表格随后的文档提交，最新 HEAD 见仓库 commits 页 |
+| 交付提交 | `5cafda80acf1`（main 分支，实现、测试、依赖声明与 docs/checks 全部证据在此提交内；完整 40 位 sha 见仓库 commits 页） |
 | 匿名入口 | 打包下载 https://codeload.github.com/liaoyuqing/clawhunt-2278-audio-preprocess/tar.gz/refs/heads/main 、README https://raw.githubusercontent.com/liaoyuqing/clawhunt-2278-audio-preprocess/main/README.md |
 
 ## 依赖
