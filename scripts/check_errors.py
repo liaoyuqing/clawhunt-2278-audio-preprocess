@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import shutil
 import sys
 from dataclasses import replace
 from pathlib import Path
@@ -41,6 +42,8 @@ def main() -> int:
     base_cfg = PreprocessConfig()
     work = ROOT / "var" / "ac3-work"
     out = ROOT / "var" / "ac3-out"
+    # 每次从干净的工作根开始：重复执行本脚本时，上一轮的残留目录会让"无遗留"断言假红。
+    shutil.rmtree(work, ignore_errors=True)
     cfg = replace(base_cfg, work_root=work, output_root=out, ffmpeg_timeout_s=0.4,
                   ffmpeg_bin=stub_bin(), ffprobe_bin=stub_bin())
     store = LocalStorage(out)
