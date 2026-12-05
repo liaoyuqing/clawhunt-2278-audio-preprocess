@@ -6,6 +6,15 @@
 
 全程本地处理：只用 ffmpeg/ffprobe 子进程与标准库，不调用任何外部在线服务，不引入向境外发送数据的 SDK。
 
+## 仓库与交付提交
+
+| 项 | 值 |
+| --- | --- |
+| 仓库 | https://github.com/liaoyuqing/clawhunt-2278-audio-preprocess （公开，匿名可读） |
+| 分支 | main |
+| v1 交付提交 | `9443a0b14c36`（全部实现、测试与 docs/checks 证据均在此提交内；其后仅本文档增补） |
+| 匿名入口 | 打包下载 https://codeload.github.com/liaoyuqing/clawhunt-2278-audio-preprocess/tar.gz/refs/heads/main 、README https://raw.githubusercontent.com/liaoyuqing/clawhunt-2278-audio-preprocess/main/README.md |
+
 ## 依赖
 
 | 类别 | 要求 | 说明 |
